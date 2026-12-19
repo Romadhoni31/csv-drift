@@ -23,6 +23,9 @@ set -e
 
 if [ -f "$PROJECT_DIR/reports/latest.json" ]; then
   cp "$PROJECT_DIR/reports/latest.json" "$PROJECT_DIR/reports/history_${TS}.json"
+  if [ "$EXIT_CODE" -eq 2 ]; then
+    "$PROJECT_DIR/scripts/notify_fail.sh" "$PROJECT_DIR/reports/latest.json" || true
+  fi
 fi
 
 # Hapus arsip history_*.json yang melebihi KEEP_COUNT (urutkan terlama ke terbaru)
