@@ -1,4 +1,4 @@
-# csv-drift
+# csv-drift Detektor Anomali & Schema Drift CLI
 
 CLI & Flask dashboard ringan untuk deteksi **schema drift**, **statistical drift**, dan **key uniqueness** pada file CSV di lingkungan terbatas (seperti Termux / ARM Android) menggunakan Python standard library.
 
