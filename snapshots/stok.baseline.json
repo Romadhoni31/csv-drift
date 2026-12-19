@@ -1,0 +1,148 @@
+{
+  "row_count": 3,
+  "columns": [
+    "sku",
+    "lokasi_rak",
+    "harga_satuan",
+    "qty_stok"
+  ],
+  "profiles": {
+    "sku": {
+      "name": "sku",
+      "inferred_type": "string",
+      "total_rows": 3,
+      "null_count": 0,
+      "null_rate": 0.0,
+      "unique_est": 3,
+      "unique_overflow": false,
+      "type_counts": {
+        "string": 3
+      },
+      "numeric": {
+        "count": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "quantiles": {
+          "q01": null,
+          "q25": null,
+          "q50": null,
+          "q75": null,
+          "q99": null
+        },
+        "reservoir": []
+      },
+      "top_categories": {
+        "SKU-01": 0.333333,
+        "SKU-02": 0.333333,
+        "SKU-03": 0.333333
+      }
+    },
+    "lokasi_rak": {
+      "name": "lokasi_rak",
+      "inferred_type": "string",
+      "total_rows": 3,
+      "null_count": 0,
+      "null_rate": 0.0,
+      "unique_est": 2,
+      "unique_overflow": false,
+      "type_counts": {
+        "string": 3
+      },
+      "numeric": {
+        "count": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null,
+        "quantiles": {
+          "q01": null,
+          "q25": null,
+          "q50": null,
+          "q75": null,
+          "q99": null
+        },
+        "reservoir": []
+      },
+      "top_categories": {
+        "A1": 0.666667,
+        "B2": 0.333333
+      }
+    },
+    "harga_satuan": {
+      "name": "harga_satuan",
+      "inferred_type": "int",
+      "total_rows": 3,
+      "null_count": 0,
+      "null_rate": 0.0,
+      "unique_est": 3,
+      "unique_overflow": false,
+      "type_counts": {
+        "int": 3
+      },
+      "numeric": {
+        "count": 3,
+        "mean": 14500.0,
+        "std": 500.0,
+        "min": 14000.0,
+        "max": 15000.0,
+        "quantiles": {
+          "q01": 14000.0,
+          "q25": 14000.0,
+          "q50": 14500.0,
+          "q75": 14500.0,
+          "q99": 14500.0
+        },
+        "reservoir": [
+          14000.0,
+          14500.0,
+          15000.0
+        ]
+      },
+      "top_categories": {
+        "14000": 0.333333,
+        "14500": 0.333333,
+        "15000": 0.333333
+      }
+    },
+    "qty_stok": {
+      "name": "qty_stok",
+      "inferred_type": "int",
+      "total_rows": 3,
+      "null_count": 0,
+      "null_rate": 0.0,
+      "unique_est": 3,
+      "unique_overflow": false,
+      "type_counts": {
+        "int": 3
+      },
+      "numeric": {
+        "count": 3,
+        "mean": 15.666667,
+        "std": 4.041452,
+        "min": 12.0,
+        "max": 20.0,
+        "quantiles": {
+          "q01": 12.0,
+          "q25": 12.0,
+          "q50": 15.0,
+          "q75": 15.0,
+          "q99": 15.0
+        },
+        "reservoir": [
+          20.0,
+          15.0,
+          12.0
+        ]
+      },
+      "top_categories": {
+        "20": 0.333333,
+        "15": 0.333333,
+        "12": 0.333333
+      }
+    }
+  },
+  "source_file": "base.csv",
+  "created_at": "2026-12-19T18:15:19.952501+00:00"
+}

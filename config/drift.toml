@@ -1,0 +1,24 @@
+[general]
+sample_reservoir = 2048
+max_categories = 50
+fail_on_warn = false
+
+[thresholds]
+row_count_warn_pct = 0.30
+row_count_fail_pct = 0.70
+null_rate_delta_warn = 0.10
+null_rate_delta_fail = 0.25
+z_score_warn = 2.5
+z_score_fail = 4.0
+tail_breach_warn = 0.05
+psi_warn = 0.10
+psi_fail = 0.25
+unseen_ratio_warn = 0.05
+
+[columns.sku]
+role = "key"
+allow_unseen_ratio = 0.05
+
+[columns.harga_satuan]
+type = "float"
+min = 0.0
